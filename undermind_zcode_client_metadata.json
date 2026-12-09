@@ -1,0 +1,12 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/lby0900/mcp-client-metadata@main/undermind_zcode_client_metadata.json",
+  "client_name": "ZCode via mcp-remote",
+  "redirect_uris": [
+    "http://localhost:14247/callback",
+    "http://localhost:3333/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp"
+}
